@@ -1,0 +1,25 @@
+O Python possui sua biblioteca padrão que ja contem uma grande variedade de modulos e funçoes que podem ser utilizadas
+para divesas coisas.
+
+A hierarquia padrão de importação respeita o seguinte fluxo:
+
+Função -> Modulo -> Biblioteca
+
+Logo, quando importamos uma função, ela pertence a um modulo e esse modulo pertence a uma biblioteca.
+
+Exemplo que pode ser rodado no IDLE do Python :
+
+>>>import.sys -> aqui esta sendo importado o modulo sys da biblioteca padrão, agora pode ser usado funçoes desse modulo
+>>> sys.platform -> essa função 'platform' que esta dentro do modulo sys, basicamente informa em qual plataforma seu
+codigo esta sendo executado.
+
+Importante salientar que mesmo as funções que estão dentro dos modulos, podem conter modulos subjacentes.
+Exemplo disso é na função datetime que esta no codigo.
+Nela é possivel chamar outras funçoes que seguem o estilo de arvore onde voce percorre atraves de um ponto de entrada,
+todos os outros pontos que pertencem a essa entrada.
+
+Ex: MODULO datetime -> Função datetime -> Função subjacente date -> metodo today() -> metodo -> atributo day
+
+>>>import datetime -> importa o modulo
+>>>datetime.date.today() -> chama a função desse modulo
+>>>datetime.date.today().day -> utiliza uma função subjacente para pegar exatamente o dia da data atual.
